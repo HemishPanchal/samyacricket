@@ -1,0 +1,7 @@
+C:\Users\webuser55\source\repos\new cricket\bin\Debug\new cricket.exe.config
+C:\Users\webuser55\source\repos\new cricket\bin\Debug\new cricket.exe
+C:\Users\webuser55\source\repos\new cricket\bin\Debug\new cricket.pdb
+C:\Users\webuser55\source\repos\new cricket\obj\Debug\new cricket.csproj.AssemblyReference.cache
+C:\Users\webuser55\source\repos\new cricket\obj\Debug\new cricket.csproj.CoreCompileInputs.cache
+C:\Users\webuser55\source\repos\new cricket\obj\Debug\new cricket.exe
+C:\Users\webuser55\source\repos\new cricket\obj\Debug\new cricket.pdb
